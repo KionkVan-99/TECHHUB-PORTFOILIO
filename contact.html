@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contact | TECH HUB</title>
+
+  <meta
+    name="description"
+    content="Get in touch with TECH HUB for web development, mobile applications, fullstack systems, AI automation and digital products."
+  />
+
+  <link rel="stylesheet" href="contact.css" />
+</head>
+
+<body>
+
+  <!-- =====================================================
+       PAGE LOADER
+  ====================================================== -->
+
+  <div class="page-loader">
+    <div class="loader-logo">&lt;/&gt;</div>
+    <div class="loader-line"></div>
+    <p>TECH HUB</p>
+  </div>
+
+
+  <!-- =====================================================
+       CUSTOM CURSOR
+  ====================================================== -->
+
+  <div class="cursor"></div>
+  <div class="cursor-dot"></div>
+
+
+  <!-- =====================================================
+       NAVBAR
+  ====================================================== -->
+
+  <header class="navbar">
+
+    <div class="nav-container">
+
+      <!-- LOGO -->
+
+      <a href="index.html" class="nav-logo">
+
+        <span class="logo-mark">&lt;/&gt;</span>
+
+        <span class="logo-text">
+          TECH<span>HUB</span>
+        </span>
+
+      </a>
+
+
+      <!-- DESKTOP NAVIGATION -->
+
+      <nav class="nav-links">
+
+        <a href="index.html">
+          Home
+        </a>
+
+        <a href="about.html">
+          About
+        </a>
+
+        <a href="projects.html">
+          Projects
+        </a>
+
+        <a href="contact.html" class="active">
+          Contact
+        </a>
+
+      </nav>
+
+
+      <!-- NAV CTA -->
+
+      <a href="#contact-form" class="nav-cta">
+
+        Let's Talk
+
+        <span>↗</span>
+
+      </a>
+
+
+      <!-- MOBILE BUTTON -->
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Open navigation menu"
+      >
+
+        <span></span>
+        <span></span>
+
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE MENU
+  ====================================================== -->
+
+  <div class="mobile-menu" id="mobileMenu">
+
+    <div class="mobile-menu-inner">
+
+      <p class="mobile-label">
+        NAVIGATION
+      </p>
+
+
+      <a href="index.html">
+
+        <span>01</span>
+
+        Home
+
+      </a>
+
+
+      <a href="about.html">
+
+        <span>02</span>
+
+        About
+
+      </a>
+
+
+      <a href="projects.html">
+
+        <span>03</span>
+
+        Projects
+
+      </a>
+
+
+      <a
+        href="contact.html"
+        class="active"
+      >
+
+        <span>04</span>
+
+        Contact
+
+      </a>
+
+
+      <div class="mobile-menu-bottom">
+
+        <p>
+          Have an idea?
+        </p>
+
+        <strong>
+          Let's build it.
+        </strong>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================================
+       CONTACT HERO
+  ====================================================== -->
+
+  <main>
+
+    <section class="contact-hero">
+
+      <div class="hero-background"></div>
+
+      <div class="container">
+
+        <div class="hero-content reveal">
+
+          <span class="eyebrow">
+            GET IN TOUCH
+          </span>
+
+
+          <h1>
+
+            Let's build something
+
+            <span>
+              worth talking about.
+            </span>
+
+          </h1>
+
+
+          <p>
+
+            Have a project, idea, or problem you want to solve?
+
+            Tell me what you're working on and let's explore
+            how technology can turn the idea into something real.
+
+          </p>
+
+
+          <div class="hero-actions">
+
+            <a
+              href="#contact-form"
+              class="primary-btn"
+            >
+
+              Start a conversation
+
+              <span>↗</span>
+
+            </a>
+
+
+            <a
+              href="projects.html"
+              class="secondary-btn"
+            >
+
+              See my work
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CONTACT INFORMATION
+    ====================================================== -->
+
+    <section class="contact-info-section">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <span class="eyebrow">
+            HOW I CAN HELP
+          </span>
+
+          <h2>
+            Let's turn your idea
+            <span>into a digital experience.</span>
+          </h2>
+
+        </div>
+
+
+        <div class="contact-info-grid">
+
+
+          <!-- CARD 1 -->
+
+          <article class="contact-info-card reveal">
+
+            <div class="card-number">
+              01
+            </div>
+
+            <div class="card-icon">
+              &lt;/&gt;
+            </div>
+
+            <h3>
+              Web Development
+            </h3>
+
+            <p>
+              Modern websites and web applications
+              designed around usability, performance,
+              responsiveness and real-world problems.
+            </p>
+
+          </article>
+
+
+          <!-- CARD 2 -->
+
+          <article class="contact-info-card reveal">
+
+            <div class="card-number">
+              02
+            </div>
+
+            <div class="card-icon">
+              ◎
+            </div>
+
+            <h3>
+              Mobile Applications
+            </h3>
+
+            <p>
+              Mobile experiences that make products
+              easier to access, use and interact with
+              across different devices.
+            </p>
+
+          </article>
+
+
+          <!-- CARD 3 -->
+
+          <article class="contact-info-card reveal">
+
+            <div class="card-number">
+              03
+            </div>
+
+            <div class="card-icon">
+              AI
+            </div>
+
+            <h3>
+              AI & Automation
+            </h3>
+
+            <p>
+              Intelligent digital solutions that
+              automate repetitive processes and
+              help users get more done.
+            </p>
+
+          </article>
+
+
+          <!-- CARD 4 -->
+
+          <article class="contact-info-card reveal">
+
+            <div class="card-number">
+              04
+            </div>
+
+            <div class="card-icon">
+              +
+            </div>
+
+            <h3>
+              Custom Solutions
+            </h3>
+
+            <p>
+              If you have a unique problem, we can
+              explore the right technology and build
+              a solution around your actual needs.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CONTACT FORM SECTION
+    ====================================================== -->
+
+    <section
+      class="contact-form-section"
+      id="contact-form"
+    >
+
+      <div class="container">
+
+        <div class="form-layout">
+
+
+          <!-- LEFT SIDE -->
+
+          <div class="form-intro reveal">
+
+            <span class="eyebrow">
+              START A PROJECT
+            </span>
+
+
+            <h2>
+              Tell me about
+              <span>your idea.</span>
+            </h2>
+
+
+            <p>
+
+              You don't need to have everything figured
+              out before reaching out.
+
+            </p>
+
+
+            <p>
+
+              Share what you're trying to build,
+              the problem you're facing, or simply
+              the idea that's been on your mind.
+
+            </p>
+
+
+            <div class="conversation-note">
+
+              <div class="note-icon">
+                →
+              </div>
+
+              <div>
+
+                <strong>
+                  Not sure where to start?
+                </strong>
+
+                <p>
+                  That's completely fine.
+                  Just explain the idea in your own words.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- RIGHT SIDE FORM -->
+
+          <div class="form-wrapper reveal">
+
+            <form
+              id="contactForm"
+              action="https://formspree.io/f/myegaojq"
+              method="POST"
+            >
+
+              <!-- NAME -->
+
+              <div class="form-group">
+
+                <label for="name">
+                  Your name
+                </label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="John Doe"
+                  required
+                />
+
+              </div>
+
+
+              <!-- EMAIL -->
+
+              <div class="form-group">
+
+                <label for="email">
+                  Email address
+                </label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+
+              </div>
+
+
+              <!-- PROJECT TYPE -->
+
+              <div class="form-group">
+
+                <label for="projectType">
+                  What do you want to build?
+                </label>
+
+                <select
+                  id="projectType"
+                  name="project_type"
+                  required
+                >
+
+                  <option value="">
+                    Select an option
+                  </option>
+
+                  <option value="website">
+                    Website
+                  </option>
+
+                  <option value="web-app">
+                    Web Application
+                  </option>
+
+                  <option value="mobile-app">
+                    Mobile Application
+                  </option>
+
+                  <option value="ai">
+                    AI / Automation
+                  </option>
+
+                  <option value="other">
+                    Something else
+                  </option>
+
+                </select>
+
+              </div>
+
+
+              <!-- BUDGET -->
+
+              <div class="form-group">
+
+                <label for="budget">
+                  Project budget
+                </label>
+
+                <select
+                  id="budget"
+                  name="budget"
+                >
+
+                  <option value="">
+                    Prefer not to say
+                  </option>
+
+                  <option value="under-100">
+                    Under $100
+                  </option>
+
+                  <option value="100-500">
+                    $100 – $500
+                  </option>
+
+                  <option value="500-1000">
+                    $500 – $1,000
+                  </option>
+
+                  <option value="1000-plus">
+                    $1,000+
+                  </option>
+
+                  <option value="discuss">
+                    Let's discuss
+                  </option>
+
+                </select>
+
+              </div>
+
+
+              <!-- MESSAGE -->
+
+              <div class="form-group">
+
+                <label for="message">
+                  Tell me about your project
+                </label>
+
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="7"
+                  placeholder="What are you trying to build? What problem should it solve?"
+                  required
+                ></textarea>
+
+              </div>
+
+
+              <!-- HIDDEN SUBJECT -->
+
+              <input
+                type="hidden"
+                name="_subject"
+                value="New TECH HUB Project Inquiry"
+              />
+
+
+              <!-- FORM MESSAGE -->
+
+              <div
+                id="formMessage"
+                class="form-message"
+              ></div>
+
+
+              <!-- SUBMIT -->
+
+              <button
+                type="submit"
+                class="submit-btn"
+              >
+
+                <span>
+                  Send project inquiry
+                </span>
+
+                <strong>
+                  ↗
+                </strong>
+
+              </button>
+
+
+              <p class="form-disclaimer">
+
+                Your information is only used to respond
+                to your inquiry.
+
+              </p>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         PROCESS
+    ====================================================== -->
+
+    <section class="process-section">
+
+      <div class="container">
+
+        <div class="section-heading centered reveal">
+
+          <span class="eyebrow">
+            WHAT HAPPENS NEXT
+          </span>
+
+          <h2>
+            Simple process.
+            <span>Clear communication.</span>
+          </h2>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+          <div class="process-item reveal">
+
+            <span>
+              01
+            </span>
+
+            <h3>
+              You reach out
+            </h3>
+
+            <p>
+              Send a message explaining your idea,
+              project or problem.
+            </p>
+
+          </div>
+
+
+          <div class="process-item reveal">
+
+            <span>
+              02
+            </span>
+
+            <h3>
+              We discuss it
+            </h3>
+
+            <p>
+              We look at your goals and figure out
+              what the project actually needs.
+            </p>
+
+          </div>
+
+
+          <div class="process-item reveal">
+
+            <span>
+              03
+            </span>
+
+            <h3>
+              We build
+            </h3>
+
+            <p>
+              Once everything is clear, the idea
+              becomes a real digital product.
+            </p>
+
+          </div>
+
+
+          <div class="process-item reveal">
+
+            <span>
+              04
+            </span>
+
+            <h3>
+              We improve
+            </h3>
+
+            <p>
+              We refine the experience and make sure
+              the final product solves the intended problem.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FINAL CTA
+    ====================================================== -->
+
+    <section class="final-cta">
+
+      <div class="container">
+
+        <div class="final-cta-content reveal">
+
+          <span class="eyebrow">
+            HAVE AN IDEA?
+          </span>
+
+          <h2>
+            Let's make it
+            <span>real.</span>
+          </h2>
+
+          <p>
+            Great digital products start with a conversation.
+          </p>
+
+          <a
+            href="#contact-form"
+            class="primary-btn"
+          >
+
+            Start a conversation
+
+            <span>↗</span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div>
+
+          <a
+            href="index.html"
+            class="footer-logo"
+          >
+            TECH HUB
+          </a>
+
+          <p>
+            Building digital experiences
+            that solve real problems.
+          </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+          <a href="index.html">
+            Home
+          </a>
+
+          <a href="about.html">
+            About
+          </a>
+
+          <a href="projects.html">
+            Projects
+          </a>
+
+          <a href="contact.html">
+            Contact
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="footer-bottom">
+
+        <span>
+          © 2026 TECH HUB
+        </span>
+
+        <span>
+          Built with purpose.
+        </span>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <script src="contact.js"></script>
+
+</body>
+</html>

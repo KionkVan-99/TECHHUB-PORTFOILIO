@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="TECH HUB Projects — Explore websites, mobile applications, fullstack systems and AI projects."
+  >
+
+  <title>Projects — TECH HUB</title>
+
+  <link rel="stylesheet" href="projects.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       PAGE LOADER
+  ====================================================== -->
+
+  <div class="page-loader">
+
+    <div class="loader-content">
+
+      <div class="loader-logo">
+        TECH<span>HUB</span>
+      </div>
+
+      <div class="loader-line"></div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================================
+       CUSTOM CURSOR
+  ====================================================== -->
+
+  <div class="cursor"></div>
+  <div class="cursor-dot"></div>
+
+
+  <!-- =====================================================
+       NAVBAR
+  ====================================================== -->
+
+  <header class="navbar">
+
+    <div class="nav-container">
+
+      <a href="index.html" class="logo">
+        TECH<span>HUB</span>
+      </a>
+
+
+      <!-- DESKTOP NAV -->
+
+      <nav class="nav-links">
+
+        <a href="index.html" class="nav-link">
+          Home
+        </a>
+
+        <a href="about.html" class="nav-link">
+          About
+        </a>
+
+        <a href="projects.html" class="nav-link active">
+          Projects
+        </a>
+
+        <a href="services.html" class="nav-link">
+          Services
+        </a>
+
+        <a href="contact.html" class="nav-link">
+          Contact
+        </a>
+
+      </nav>
+
+
+      <a
+        href="contact.html"
+        class="nav-cta"
+      >
+        Let's Talk
+      </a>
+
+
+      <!-- MOBILE BUTTON -->
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Open menu"
+      >
+
+        <span></span>
+        <span></span>
+
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE MENU
+  ====================================================== -->
+
+  <div
+    class="mobile-menu"
+    id="mobileMenu"
+  >
+
+    <a href="index.html">
+      Home
+    </a>
+
+    <a href="about.html">
+      About
+    </a>
+
+    <a href="projects.html">
+      Projects
+    </a>
+
+    <a href="services.html">
+      Services
+    </a>
+
+    <a href="contact.html">
+      Contact
+    </a>
+
+  </div>
+
+
+  <!-- =====================================================
+       HERO
+  ====================================================== -->
+
+  <main>
+
+    <section class="projects-hero">
+
+      <div class="hero-content reveal">
+
+        <div class="hero-label">
+          SELECTED WORK
+        </div>
+
+        <h1 class="hero-title">
+          PROJECTS<br>
+          THAT <span>MATTER.</span>
+        </h1>
+
+        <p class="hero-description">
+          A collection of digital experiences, applications
+          and systems I've designed and built to solve real
+          problems and create meaningful experiences.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         PROJECTS
+    ====================================================== -->
+
+    <section
+      class="projects-section"
+      id="projects"
+    >
+
+      <!-- FILTER -->
+
+      <div class="project-filter reveal">
+
+        <button
+          class="filter-btn active"
+          data-filter="all"
+        >
+          All Projects
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="web"
+        >
+          Web
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="mobile"
+        >
+          Mobile
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="fullstack"
+        >
+          Fullstack
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="ai"
+        >
+          AI
+        </button>
+
+      </div>
+
+
+      <!-- =================================================
+           PROJECT GRID
+      ================================================== -->
+
+      <div class="projects-grid">
+
+
+        <!-- PROJECT 01 -->
+
+        <article
+          class="project-card reveal"
+          data-category="fullstack"
+        >
+
+          <div class="project-image">
+
+            <span class="project-number">
+              01
+            </span>
+
+            <div class="project-icon">
+              🚗
+            </div>
+
+          </div>
+
+
+          <div class="project-content">
+
+            <div class="project-category">
+              FULLSTACK / MARKETPLACE
+            </div>
+
+            <h2 class="project-title">
+              Car Marketplace
+            </h2>
+
+            <p class="project-description">
+              A modern marketplace concept designed to
+              make discovering, comparing and listing
+              vehicles easier.
+            </p>
+
+
+            <div class="project-footer">
+
+              <span class="project-tech">
+                React • Node • Database
+              </span>
+
+              <a
+                href="#"
+                class="project-link"
+                data-project="car"
+              >
+                View Project
+                <span>↗</span>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 02 -->
+
+        <article
+          class="project-card reveal"
+          data-category="mobile"
+        >
+
+          <div class="project-image">
+
+            <span class="project-number">
+              02
+            </span>
+
+            <div class="project-icon">
+              🍲
+            </div>
+
+          </div>
+
+
+          <div class="project-content">
+
+            <div class="project-category">
+              MOBILE APPLICATION
+            </div>
+
+            <h2 class="project-title">
+              Recipe Application
+            </h2>
+
+            <p class="project-description">
+              A mobile experience for discovering,
+              exploring and organizing recipes through
+              API-powered content.
+            </p>
+
+
+            <div class="project-footer">
+
+              <span class="project-tech">
+                React Native • Expo • API
+              </span>
+
+              <a
+                href="#"
+                class="project-link"
+                data-project="recipe"
+              >
+                View Project
+                <span>↗</span>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 03 -->
+
+        <article
+          class="project-card reveal"
+          data-category="ai"
+        >
+
+          <div class="project-image">
+
+            <span class="project-number">
+              03
+            </span>
+
+            <div class="project-icon">
+              ✦
+            </div>
+
+          </div>
+
+
+          <div class="project-content">
+
+            <div class="project-category">
+              AI / AUTOMATION
+            </div>
+
+            <h2 class="project-title">
+              AI Assistant
+            </h2>
+
+            <p class="project-description">
+              An intelligent assistant concept designed
+              to help users access information and
+              automate repetitive digital tasks.
+            </p>
+
+
+            <div class="project-footer">
+
+              <span class="project-tech">
+                AI • API • Automation
+              </span>
+
+              <a
+                href="#"
+                class="project-link"
+                data-project="ai"
+              >
+                View Project
+                <span>↗</span>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 04 -->
+
+        <article
+          class="project-card reveal"
+          data-category="web"
+        >
+
+          <div class="project-image">
+
+            <span class="project-number">
+              04
+            </span>
+
+            <div class="project-icon">
+              🌍
+            </div>
+
+          </div>
+
+
+          <div class="project-content">
+
+            <div class="project-category">
+              WEB EXPERIENCE
+            </div>
+
+            <h2 class="project-title">
+              Abia Archive
+            </h2>
+
+            <p class="project-description">
+              A digital archive created to preserve,
+              explore and present the history, culture
+              and identity of Abia State.
+            </p>
+
+
+            <div class="project-footer">
+
+              <span class="project-tech">
+                HTML • CSS • JavaScript
+              </span>
+
+              <a
+                href="#"
+                class="project-link"
+                data-project="archive"
+              >
+                View Project
+                <span>↗</span>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+      </div>
+
+
+      <!-- =================================================
+           CTA
+      ================================================== -->
+
+      <div class="projects-cta reveal">
+
+        <div class="cta-label">
+          HAVE AN IDEA?
+        </div>
+
+        <h2>
+          LET'S BUILD IT.
+        </h2>
+
+        <p>
+          Have a problem that needs a digital solution?
+          Let's turn the idea into something useful,
+          functional and memorable.
+        </p>
+
+        <a
+          href="contact.html"
+          class="cta-button"
+        >
+          Start a Project
+          <span>↗</span>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <div class="footer-logo">
+        TECH<span>HUB</span>
+      </div>
+
+      <p>
+        © 2026 TECH HUB. All rights reserved.
+      </p>
+
+      <p>
+        Building digital experiences.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =====================================================
+       PROJECT MODAL
+  ====================================================== -->
+
+  <div
+    class="project-modal"
+    id="projectModal"
+  >
+
+    <div class="modal-overlay"></div>
+
+    <div class="modal-box">
+
+      <button
+        class="modal-close"
+        id="modalClose"
+        aria-label="Close project"
+      >
+        ×
+      </button>
+
+
+      <div class="modal-category" id="modalCategory">
+        PROJECT
+      </div>
+
+      <h2 id="modalTitle">
+        Project Title
+      </h2>
+
+      <p
+        class="modal-description"
+        id="modalDescription"
+      >
+      </p>
+
+
+      <div class="modal-section">
+
+        <span>
+          THE PROBLEM
+        </span>
+
+        <p id="modalProblem"></p>
+
+      </div>
+
+
+      <div class="modal-section">
+
+        <span>
+          THE APPROACH
+        </span>
+
+        <p id="modalApproach"></p>
+
+      </div>
+
+
+      <div class="modal-section">
+
+        <span>
+          WHAT I LEARNED
+        </span>
+
+        <p id="modalLearning"></p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="projects.js"></script>
+
+</body>
+</html>
